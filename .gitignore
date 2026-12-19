@@ -1,0 +1,66 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.local
+.env.production.local
+.env.development.local
+.env.test.local
+
+# Dependencies
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+build
+.next
+.nuxt
+.output
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Testing
+coverage
+.nyc_output
+
+# Misc
+.cache
+.temp
+.tmp
+*.tmp
+*.pid
+*.seed
+*.pid.lock
+
+# Local uploads storage
+storage/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3

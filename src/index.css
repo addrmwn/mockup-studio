@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --surface-primary: #ffffff;
+  --surface-secondary: #f5f5f5;
+  --surface-tertiary: #e5e5e5;
+  --surface-elevated: #ffffff;
+  --content-primary: #171717;
+  --content-secondary: #404040;
+  --content-tertiary: #737373;
+  --content-inverted: #ffffff;
+  --border-primary: #e5e5e5;
+  --border-secondary: #d4d4d4;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --surface-primary: #0a0a0c;
+  --surface-secondary: rgba(23, 23, 23, 0.4);
+  --surface-tertiary: #262626;
+  --surface-elevated: #171717;
+  --content-primary: #f5f5f5;
+  --content-secondary: #d4d4d4;
+  --content-tertiary: #737373;
+  --content-inverted: #0a0a0c;
+  --border-primary: #262626;
+  --border-secondary: #404040;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--surface-primary);
+  color: var(--content-primary);
+}
+
+/* subtle grid backdrop for the canvas workspace */
+.workspace-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* thin custom scrollbar for the sidebar */
+.thin-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #2e303a;
+  border-radius: 4px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* shared auth form controls */
+.auth-input {
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-primary);
+  background: var(--surface-primary);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: var(--content-primary);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.auth-input:focus {
+  border-color: #6366f1;
+}
+.auth-input::placeholder {
+  color: var(--content-tertiary);
+}
+.auth-primary-btn {
+  width: 100%;
+  border-radius: 0.5rem;
+  background: #4f46e5;
+  padding: 0.625rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #fff;
+  transition: background-color 0.15s;
+}
+.auth-primary-btn:hover {
+  background: #6366f1;
+}
+.auth-primary-btn:disabled {
+  opacity: 0.6;
+}

@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /$
+Allow: /login
+Allow: /register
+Disallow: /app
+Disallow: /dashboard
+Disallow: /projects
+Disallow: /billing
+Disallow: /account
+Disallow: /admin
+Disallow: /checkout
+Disallow: /api
+
+Sitemap: https://mockstudio.id/sitemap.xml
