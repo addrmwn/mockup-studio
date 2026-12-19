@@ -105,7 +105,8 @@ export function ObjectsPanel() {
             value={chipRowText}
             onChange={(e) => setChipRowText(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === 'Enter' && !chipRowText.trim()) return;
+              if (e.key !== 'Enter') return;
+              e.preventDefault();
               handleAddChipRow();
             }}
             placeholder="Pulsa, Voucher Game, Tagihan"
