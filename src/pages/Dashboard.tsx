@@ -271,7 +271,7 @@ function StatCard({
         <div
           className={`absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br ${accent}`}
         >
-          {Icon({ className: 'h-5 w-5' }) as React.ReactNode}
+          <Icon className="h-5 w-5" />
         </div>
       )}
       <div className="text-sm text-content-tertiary">{label}</div>
